@@ -12,7 +12,7 @@ placedDefault = [
     {'row': 2, 'col': 2, 'tile': ["dblu-pink-arro", "maro-gree-arro", "gree-oran-snow", "maro-yell-star"]},  # tile 208 (1-based)
     {'row': 2, 'col': 13, 'tile': ["dblu-pink-arro", "oran-purp-star", "dblu-pink-arro", "dblu-pblu-squa"]}, # tile 255 (1-based)
     {'row': 13, 'col': 2, 'tile': ["dblu-pblu-squa", "purp-yell-arro", "pink-yell-towe", "gree-oran-snow"]}, # tile 181 (1-based)
-    {'row': 13, 'col': 13, 'tile': ["yell-dblu-towe", "pblu-pink-snow", "pink-yell-towe", "yell-gree-squa"]} # tile 249 (1-based)
+    {'row': 13, 'col': 13, 'tile': ["pblu-pink-snow", "pink-yell-towe", "yell-gree-squa", "yell-dblu-towe"]} # tile 249 (1-based)
 ]
 
 parser = argparse.ArgumentParser(
@@ -109,5 +109,5 @@ if __name__ == "__main__":
         'tiles': [mapTile(mapping, tile) for tile in tiles],
         'placed': [mapPlaced(mapping, placed) for placed in json.loads(args.placed)],
     }
-    
+
     print(json.dumps(puzzle))
